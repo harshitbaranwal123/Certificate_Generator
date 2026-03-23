@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>SmartCert Generator</title>
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- PDF Download Libraries -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  
+</head>
+<body>
+
+<div class="container">
+
+  <!-- LEFT: FORM -->
+  <div class="form-section">
+    <h2>Generate Certificate</h2>
+
+    <input type="text" id="name" placeholder="Enter Name">
+    <input type="text" id="course" placeholder="Course Name">
+    <input type="date" id="date">
+
+    <button onclick="generateCertificate()">Generate</button>
+    <button onclick="downloadPDF()">Download PDF</button>
+  </div>
+
+  <!-- RIGHT: CERTIFICATE -->
+  <div class="preview-section">
+    <div id="certificate">
+
+      <h1>CERTIFICATE</h1>
+      <p>This is to certify that</p>
+
+      <h2 id="certName">Your Name</h2>
+
+      <p>has successfully completed</p>
+
+      <h3 id="certCourse">Course Name</h3>
+
+      <p id="certDate">Date</p>
+
+  <div class="signature-seal"></div>
+  <div class="decor-line top"></div>
+  <div class="decor-line bottom"></div>
+    </div>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
